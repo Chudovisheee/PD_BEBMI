@@ -1,11 +1,4 @@
-/* ==========================================================================
-   postMessageHandler.js — навигация между страницами по postMessage
-   (команды от оболочки ридера).
-   ========================================================================== */
-
-/* Общее количество страниц книги.
-   Должно совпадать с totalStandardPages в assets/ui.js. */
-var BOOK_TOTAL_PAGES = 12;
+var BOOK_TOTAL_PAGES = 14;
 
 window.addEventListener('message', function (event) {
   if (!event.data || event.data.newPageNumber === undefined) return;

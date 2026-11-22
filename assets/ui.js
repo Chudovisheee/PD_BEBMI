@@ -1,18 +1,18 @@
 document.addEventListener('DOMContentLoaded', function() {
 
     const UI_CONFIG = {
-        totalStandardPages: 12, // кол-во стандартных страниц
-        imageExtension: 'png', // формат картинок которые скрипт подсасывает из table-of-content
+        totalStandardPages: 14,
+        imageExtension: 'png',
 
         hiddenPages: [],
-        //тут лежат нестандартные страницы (например, когда у вас несколько версий одной страницы должны переключаться скриптом и быть в разных html)
+
         customPages: [],
-        // тут страницы с нестандартными переходами
+
         customNavigation: {},
-        //тут страницы на которых нужно выключит навигацию стрелками клавы
+
         disabledKeyboardPages: [],
 
-        //Тут лежат подсказки
+
         pageHints: {
             'index.html': 'Добро пожаловать! Нажмите кнопку "ЧИТАТЬ ДАЛЕЕ", чтобы начать.',
             '5.html': 'Охотник бродит по лесу. Двигай картинку влево-вправо, чтобы его всё время закрывали деревья, — тогда он не заметит Бемби.',
@@ -165,8 +165,9 @@ document.addEventListener('DOMContentLoaded', function() {
         ]);
 
         navigation.append(prevBtn, topBtn, nextBtn, bottomBtn, hintBtn);
+        if (currentNum === maxPageNum) nextBtn.style.display = 'none';
 
-        // --- Модальное окно подсказки ---
+
         const modal = el('div', 'hint-modal', { id: 'UI__hint-modal' }, [
             el('div', 'hint-modal__overlay', { id: 'hint-modal-overlay' }),
             el('div', 'hint-modal__content', {}, [
