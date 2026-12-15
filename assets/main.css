@@ -25,7 +25,7 @@ hr {
   overflow: visible;
 }
 pre {
-  font-family: monospace, monospace;
+  font-family: "Raleway", sans-serif;
   font-size: 1em;
 }
 a {
@@ -36,7 +36,7 @@ b, strong {
   font-weight: bolder;
 }
 code, kbd, samp {
-  font-family: monospace, monospace;
+  font-family: "Raleway", sans-serif;
   font-size: 1em;
 }
 small {
@@ -61,7 +61,7 @@ svg:not(:root) {
   overflow: hidden;
 }
 button, input, optgroup, select, textarea {
-  font-family: sans-serif;
+  font-family: "Raleway", sans-serif;
   font-size: 100%;
   line-height: 1.15;
   margin: 0;
@@ -76,67 +76,19 @@ button, input, optgroup, select, textarea {
 
 /* ---------- 2. Шрифты ---------- */
 @font-face {
-  font-family: "Montserrat Alternates";
-  src: url("../fonts/MontserratAlternates-Regular.ttf") format("truetype");
-  font-weight: 400;
+  font-family: "Raleway";
+  src: url("../fonts/Raleway.ttf") format("truetype");
   font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
 }
+
 @font-face {
-  font-family: "Montserrat Alternates";
-  src: url("../fonts/MontserratAlternates-SemiBold.ttf") format("truetype");
-  font-weight: 600;
-  font-style: normal;
-}
-@font-face {
-  font-family: "Montserrat Alternates";
-  src: url("../fonts/MontserratAlternates-Bold.ttf") format("truetype");
-  font-weight: 700;
-  font-style: normal;
-}
-@font-face {
-  font-family: "PT Astra Sans";
-  src: local("PT Astra Sans Regular"), local("PT Astra Sans-Regular"),
-       url("../fonts/pt-astra-sans_regular.woff2") format("woff2"),
-       url("../fonts/pt-astra-sans_regular.woff") format("woff"),
-       url("../fonts/pt-astra-sans_regular.ttf") format("truetype");
-  font-weight: 400;
-  font-style: normal;
-}
-@font-face {
-  font-family: "PT Astra Sans";
-  src: local("PT Astra Sans Bold"), local("PT Astra Sans-Bold"),
-       url("../fonts/pt-astra-sans_bold.woff2") format("woff2"),
-       url("../fonts/pt-astra-sans_bold.woff") format("woff"),
-       url("../fonts/pt-astra-sans_bold.ttf") format("truetype");
-  font-weight: 700;
-  font-style: normal;
-}
-@font-face {
-  font-family: "PT Astra Serif";
-  src: local("PT Astra Serif Regular"), local("PT Astra Serif-Regular"),
-       url("../fonts/pt-astra-serif_regular.woff2") format("woff2"),
-       url("../fonts/pt-astra-serif_regular.woff") format("woff"),
-       url("../fonts/pt-astra-serif_regular.ttf") format("truetype");
-  font-weight: 400;
-  font-style: normal;
-}
-@font-face {
-  font-family: "PT Astra Serif";
-  src: local("PT Astra Serif Italic"), local("PT Astra Serif-Italic"),
-       url("../fonts/pt-astra-serif_italic.woff2") format("woff2"),
-       url("../fonts/pt-astra-serif_italic.woff") format("woff"),
-       url("../fonts/pt-astra-serif_italic.ttf") format("truetype");
-  font-weight: 400;
+  font-family: "Raleway";
+  src: url("../fonts/Raleway-Italic.ttf") format("truetype");
   font-style: italic;
-}
-@font-face {
-  font-family: "Open Sans";
-  src: local("Open Sans Regular"), local("Open Sans-Regular"),
-       url("../fonts/OpenSans-Regular.woff2") format("woff2"),
-       url("../fonts/OpenSans-Regular.woff") format("woff"),
-       url("../fonts/OpenSans-Regular.ttf") format("truetype");
-  font-weight: 400;
-  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
 }
 
 /* ---------- 3. База ---------- */
@@ -156,7 +108,7 @@ body {
   height: 100vh;
   background-color: #ffffff;
   overflow: hidden;
-  font-family: "Montserrat Alternates", Arial, sans-serif;
+  font-family: "Raleway", sans-serif;
 }
 
 #notify {
@@ -165,7 +117,7 @@ body {
   right: 0;
   z-index: 5;
   color: var(--bk-text, #000);
-  font-family: "Golos", sans-serif;
+  font-family: "Raleway", sans-serif;
   line-height: 120%;
   background: rgba(229, 229, 236, 0.5);
   pointer-events: none;
@@ -430,3 +382,10 @@ main.scene-left {
     width: 20%;
   }
 }
+body {
+  --bk-text: #19492e;
+  background-color: #f1f2df;
+  color: var(--bk-text);
+}
+#textbox h1, #textbox .content-item h3 { color: inherit; }
+#overtext { display: block; width: clamp(52px, 5.5vw, 106px); }

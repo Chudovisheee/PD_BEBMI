@@ -1,20 +1,20 @@
 document.addEventListener('DOMContentLoaded', function() {
 
     const UI_CONFIG = {
-        totalStandardPages: 12, // кол-во стандартных страниц
-        imageExtension: 'png', // формат картинок которые скрипт подсасывает из table-of-content
+        totalStandardPages: 14,
+        imageExtension: 'png',
 
         hiddenPages: [],
-        //тут лежат нестандартные страницы (например, когда у вас несколько версий одной страницы должны переключаться скриптом и быть в разных html)
+
         customPages: [],
-        // тут страницы с нестандартными переходами
+
         customNavigation: {},
-        //тут страницы на которых нужно выключит навигацию стрелками клавы
+
         disabledKeyboardPages: [],
 
-        //Тут лежат подсказки
+
         pageHints: {
-            'index.html': 'Добро пожаловать! Нажмите кнопку "ЧИТАТЬ ДАЛЕЕ", чтобы начать.',
+            '0.html': 'Добро пожаловать! Нажмите кнопку "ЧИТАТЬ ДАЛЕЕ", чтобы начать.',
             '5.html': 'Охотник бродит по лесу. Двигай картинку влево-вправо, чтобы его всё время закрывали деревья, — тогда он не заметит Бемби.',
         }
     };
@@ -25,7 +25,7 @@ document.addEventListener('DOMContentLoaded', function() {
             .pop()
             .toLowerCase()
             .split('?')[0]
-            .split('#')[0] || 'index.html';
+            .split('#')[0] || '0.html';
     }
 
     function el(tag, classes = '', attrs = {}, children = []) {
@@ -53,13 +53,13 @@ document.addEventListener('DOMContentLoaded', function() {
     }
 
     function getPageId(filename) {
-        if (filename === 'index.html') return 'chapter-one--page-index';
+        if (filename === '0.html') return 'chapter-one--page-0';
         return `chapter-one--page-${filename.replace('.html', '')}`;
     }
 
     function getSortedPages() {
         const pages = [];
-        pages.push({ filename: 'index.html', sortKey: 0, label: '0', image: 'page-index', isIndex: true });
+        pages.push({ filename: '0.html', sortKey: 0, label: '0', image: 'page-0', isIndex: true });
 
         for (let i = 1; i <= UI_CONFIG.totalStandardPages; i++) {
             pages.push({
@@ -165,8 +165,9 @@ document.addEventListener('DOMContentLoaded', function() {
         ]);
 
         navigation.append(prevBtn, topBtn, nextBtn, bottomBtn, hintBtn);
+        if (currentNum === maxPageNum) nextBtn.style.display = 'none';
 
-        // --- Модальное окно подсказки ---
+
         const modal = el('div', 'hint-modal', { id: 'UI__hint-modal' }, [
             el('div', 'hint-modal__overlay', { id: 'hint-modal-overlay' }),
             el('div', 'hint-modal__content', {}, [
@@ -231,6 +232,8 @@ document.addEventListener('DOMContentLoaded', function() {
     }
 
     const ui = generateUI();
+    if (ui.currentPage.isIndex) ui.prevBtn.style.display = "none";
+    if (ui.currentPage === ui.pages.at(-1)) ui.nextBtn.style.display = "none";
 
     ui.prevBtn.addEventListener('click', (e) => { e.preventDefault(); navigate('prev'); });
     ui.nextBtn.addEventListener('click', (e) => { e.preventDefault(); navigate('next'); });

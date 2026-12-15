@@ -45,7 +45,7 @@ margin:0 26px
 }
 #UI #UI__navigation #UI__next-page-button span{
   color:var(--white, #fff);
-font-family:Open Sans;
+font-family: "Raleway", sans-serif;
 font-size:18px;
 font-weight:400
 
@@ -102,7 +102,7 @@ align-items:flex-start;
 box-sizing:border-box;
 border-bottom:.5px solid var(--gray-2, #b0acb8);
 color:var(--bk-text, #000);
-font-family:PT Astra Sans;
+font-family: "Raleway", sans-serif;
 font-size:26px;
 font-style:normal;
 font-weight:700;
@@ -120,7 +120,7 @@ justify-content:space-between
 }
 #UI #UI__table-of-content .progress-box .progress-box__text span{
   color:var(--gray-1, #81818 1);
-font-family:PT Astra Sans;
+font-family: "Raleway", sans-serif;
 font-size:16px;
 font-style:normal;
 font-weight:400;
@@ -220,7 +220,7 @@ height:20px
 }
 #UI #UI__table-of-content .content .content__page span{
   color:var(--bk-text, #000);
-font-family:PT Astra Sans;
+font-family: "Raleway", sans-serif;
 font-size:23px;
 line-height:120%;
 display:flex;
@@ -322,7 +322,7 @@ cursor:pointer
 .hint-modal__title {
     margin: 0 0 16px 0;
     color: var(--bk-text, #000);
-    font-family: 'PT Astra Sans', sans-serif;
+    font-family: "Raleway", sans-serif;
     font-size: 22px;
     font-weight: 700;
     line-height: 120%;
@@ -331,7 +331,7 @@ cursor:pointer
 .hint-modal__text {
     margin: 0;
     color: var(--gray-1, #818181);
-    font-family: 'PT Astra Sans', sans-serif;
+    font-family: "Raleway", sans-serif;
     font-size: 16px;
     line-height: 150%;
     white-space: pre-wrap; /* Сохраняет переносы строк, если они есть в тексте */

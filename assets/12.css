@@ -1,0 +1,28 @@
+#scene { width: min(100vh, 56vw, 2160px); height: auto; }
+@media (orientation: portrait) { #scene { width: 100%; } }
+#overflow-wrapper img { position: absolute; height: auto; pointer-events: none; }
+.layers { position: absolute; inset: 0; }
+.background { left: 0.000%; top: 0.000%; width: 100.000%; }
+.middle-trees { left: -6.481%; top: 21.296%; width: 82.708%; }
+.bambi { left: 51.019%; top: 45.000%; width: 24.219%; }
+.blood { left: 21.296%; top: 55.648%; width: 35.156%; }
+.gobo, .blood-drops { left: 63.148%; top: 69.537%; width: 25.885%; }
+.foreground-trees { left: 0.463%; top: 0.000%; width: 97.865%; }
+.bush { left: -1.667%; top: 80.185%; width: 21.042%; }
+.mist { left: 0.000%; top: 22.685%; width: 100.000%; }
+.gobo { transform-origin: 50% 50%; }
+
+.middle-trees { z-index: 3; }
+.blood { z-index: 1; }
+.bambi-run { z-index: 2; }
+.foreground-trees { z-index: 3; }
+.mist { z-index: 3; }
+.gobo-run, .blood-drops { z-index: 4; }
+.bush { z-index: 5; }
+.foreground-trees {
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 73% 100%, 75% 59%, 76% 34%, 65% 34%, 65% 100%, 0 100%);
+}
+.foreground-trees.rear-trunk {
+  z-index: 1;
+  clip-path: polygon(65% 34%, 76% 34%, 75% 59%, 73% 100%, 65% 100%);
+}
