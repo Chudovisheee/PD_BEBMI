@@ -5,10 +5,14 @@
       "number": 1,
       "title": "Глава 1",
 <<<<<<< HEAD
+<<<<<<< HEAD
       "image": "./assets/img/table-of-content/page-0.png",
 =======
       "image": "./assets/img/table-of-content/page-index.png",
 >>>>>>> 2661eb424030358ec870c23f8953766bf023a8f1
+=======
+      "image": "./assets/img/table-of-content/page-0.png",
+>>>>>>> 6000dc466edd9f9232d6e7b624102ad8841a1773
       "pages": [
         {
           "number": 1,
