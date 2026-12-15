@@ -4,7 +4,11 @@
     {
       "number": 1,
       "title": "Глава 1",
+<<<<<<< HEAD
       "image": "./assets/img/table-of-content/page-0.png",
+=======
+      "image": "./assets/img/table-of-content/page-index.png",
+>>>>>>> 2661eb424030358ec870c23f8953766bf023a8f1
       "pages": [
         {
           "number": 1,

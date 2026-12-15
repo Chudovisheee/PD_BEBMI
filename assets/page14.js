@@ -17,10 +17,13 @@
       const entryY = 32;
       const duration = 2100;
       const stride = 350;
+<<<<<<< HEAD
       if (side === 'right') {
         const timeToBush = 1530;
         fawn.animate([{ zIndex: 1 }, { zIndex: 1 }], { delay, duration: timeToBush });
       }
+=======
+>>>>>>> 2661eb424030358ec870c23f8953766bf023a8f1
       fawn.animate([
         { transform: `translate(${entryX}%, ${entryY}%)`, opacity: 0 },
         { opacity: 1, offset: .14 },
