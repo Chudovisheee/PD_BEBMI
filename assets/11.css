@@ -118,11 +118,7 @@
   background: #ffffff;
   box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
   text-align: center;
-<<<<<<< HEAD
   font-family: "Raleway", sans-serif;
-=======
-  font-family: "Montserrat Alternates", Arial, sans-serif;
->>>>>>> 2661eb424030358ec870c23f8953766bf023a8f1
 }
 .game-card__title {
   margin: 0 0 0.6em;
@@ -152,11 +148,7 @@
   border-radius: 999px;
   background: #000000;
   color: #ffffff;
-<<<<<<< HEAD
   font-family: "Raleway", sans-serif;
-=======
-  font-family: "Open Sans", Arial, sans-serif;
->>>>>>> 2661eb424030358ec870c23f8953766bf023a8f1
   font-size: max(14px, calc(var(--su) * 36));
   cursor: pointer;
 }

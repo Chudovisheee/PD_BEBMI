@@ -36,7 +36,4 @@
 .ear-right { left: 58.92%; top: 22.91%; transform-origin: 5% 69%; }
 .left-head { left: 34.17%; top: 66.67%; transform-origin: 54% 84%; }
 .left-fawn img[class*="-leg-"], .right-fawn img[class*="-leg-"] { transform-origin: 50% 8%; }
-<<<<<<< HEAD
 .left-fawn { z-index: 1; }
-=======
->>>>>>> 2661eb424030358ec870c23f8953766bf023a8f1

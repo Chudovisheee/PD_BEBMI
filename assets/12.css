@@ -12,7 +12,6 @@
 .mist { left: 0.000%; top: 22.685%; width: 100.000%; }
 .gobo { transform-origin: 50% 50%; }
 
-<<<<<<< HEAD
 .middle-trees { z-index: 3; }
 .blood { z-index: 1; }
 .bambi-run { z-index: 2; }
@@ -27,10 +26,3 @@
   z-index: 1;
   clip-path: polygon(65% 34%, 76% 34%, 75% 59%, 73% 100%, 65% 100%);
 }
-=======
-.middle-trees { z-index: 1; }
-.bambi-run, .blood { z-index: 2; }
-.foreground-trees, .mist { z-index: 3; }
-.gobo-run, .blood-drops { z-index: 4; }
-.bush { z-index: 5; }
->>>>>>> 2661eb424030358ec870c23f8953766bf023a8f1

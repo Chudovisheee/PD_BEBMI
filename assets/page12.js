@@ -1,6 +1,5 @@
 (() => {
   const scene = document.querySelector('#overflow-wrapper');
-<<<<<<< HEAD
   const trees = scene.querySelector('.foreground-trees');
   const trunk = trees.cloneNode(false);
   trunk.classList.add('rear-trunk');
@@ -21,18 +20,6 @@
       { transform: 'translate(-78%, -16%)', offset: 0 },
       { transform: 'translate(-8%, -9%)', offset: 0.79 },
       { transform: 'translate(0, 0)', offset: 1 }
-=======
-  const run = () => {
-    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    scene.querySelector('.bambi-run').animate([
-      { transform: 'translate(-55%, -4%)' },
-      { transform: 'translate(0, 0)' }
-    ], { duration: 4900, easing: 'ease-out', fill: 'both' });
-    scene.querySelector('.gobo-run').animate([
-      { transform: 'translate(-78%, -16%)', zIndex: 2, offset: 0 },
-      { transform: 'translate(-8%, -9%)', zIndex: 2, offset: 0.79 },
-      { transform: 'translate(0, 0)', zIndex: 4, offset: 1 }
->>>>>>> 2661eb424030358ec870c23f8953766bf023a8f1
     ], { duration: 5600, fill: 'both' });
     const stride = [
       { translate: '0 0', rotate: '-2deg' },
